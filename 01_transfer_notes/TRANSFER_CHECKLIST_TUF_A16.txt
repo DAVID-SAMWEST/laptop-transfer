@@ -1,0 +1,39 @@
+﻿TRANSFER CHECKLIST FOR TUF A16
+Created: 2026-06-12 21:21:53
+
+COPY THESE USER FOLDERS:
+C:\Users\kiman\Desktop
+C:\Users\kiman\Documents
+C:\Users\kiman\Downloads
+C:\Users\kiman\Pictures
+C:\Users\kiman\Videos
+C:\Users\kiman\Music
+
+COPY THESE ROOT FOLDERS IF YOU STILL NEED THEM:
+C:\GAMES
+C:\xampp
+C:\XboxGames
+C:\My Web Sites
+C:\eSupport
+C:\kingsoft
+C:\LocalStorage
+C:\WDR
+
+OPTIONAL APP DATA / SETTINGS TO COPY FOR RECOVERY:
+C:\Users\kiman\AppData\Roaming
+C:\Users\kiman\AppData\Local
+C:\ProgramData
+
+DO NOT COPY AS NORMAL DATA:
+C:\Windows
+C:\Program Files
+C:\Program Files (x86)
+C:\Recovery
+C:\System Volume Information
+C:\$Recycle.Bin
+pagefile.sys / hiberfil.sys / swapfile.sys
+
+NOTES:
+- Apps should be reinstalled on the TUF A16; copied Program Files usually will not run properly.
+- The quick tidy only moved loose top-level files into category folders. Existing folders were left alone.
+- Check transfer-prep quick-tidy-skipped CSV for locked files that were not moved.
